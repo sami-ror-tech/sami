@@ -30,7 +30,7 @@
       "id": "app_2",
       "hidden": false,
       "source": "https://play.google.com/store/apps/details?id=appinventor.ai_sami00880.Alfatiha",
-      "privacy": "https://sami-ror-tech01.blogspot.com/2024/03/alfatiha_14.html",
+      "privacy": "privacy-alfatiha.html",
       "icon": "assets/icons/app_2.png",
       "name": {
         "ar": "سورة الفاتحة",
@@ -56,7 +56,7 @@
       "id": "alikhlas",
       "hidden": false,
       "source": "https://play.google.com/store/apps/details?id=appinventor.ai_sami00880.AlIkhlas",
-      "privacy": "https://sami-ror-tech01.blogspot.com/2025/08/blog-post.html",
+      "privacy": "privacy-al-ikhlas.html",
       "icon": "assets/icons/alikhlas.png",
       "name": {
         "ar": "سورة الإخلاص",
@@ -82,7 +82,7 @@
       "id": "my_youtube_channel",
       "hidden": false,
       "source": "https://play.google.com/store/apps/details?id=io.kodular.sami00880.My_YouTube_channel",
-      "privacy": "https://sami-ror-tech01.blogspot.com/2024/03/my-youtube-channel_14.html",
+      "privacy": "privacy-my-youtube-channel.html",
       "icon": "assets/icons/my_youtube_channel.png",
       "name": {
         "ar": "My channel",
@@ -108,7 +108,7 @@
       "id": "al_kursi",
       "hidden": false,
       "source": "https://play.google.com/store/apps/details?id=io.kodular.sami00880.al_Kursi",
-      "privacy": "https://sami-ror-tech01.blogspot.com/2024/03/privacy-policy-this-privacy-policy.html",
+      "privacy": "privacy-ayat-al-kursi.html",
       "icon": "assets/icons/al_kursi.png",
       "name": {
         "ar": "آية الكرسي",
@@ -134,7 +134,7 @@
       "id": "verses",
       "hidden": false,
       "source": "https://play.google.com/store/apps/details?id=io.kodular.sami00880.Verses_of_the_exorcist",
-      "privacy": "https://sami-ror-tech01.blogspot.com/2024/03/blog-post.html",
+      "privacy": "privacy-al-muawwidhat.html",
       "icon": "assets/icons/verses.png",
       "name": {
         "ar": "المعوذات الثلاث",
@@ -160,7 +160,7 @@
       "id": "video_player",
       "hidden": false,
       "source": "https://play.google.com/store/apps/details?id=com.sami.ror.tech.videoPlayer",
-      "privacy": "https://sami-ror-tech01.blogspot.com/2024/04/video-player.html",
+      "privacy": "privacy-video-player.html",
       "icon": "assets/icons/video_player.png",
       "name": {
         "ar": "video Player",
@@ -186,7 +186,7 @@
       "id": "app_3",
       "hidden": false,
       "source": "https://play.google.com/store/apps/details?id=appinventor.ai_sami00880.Animals_Sounds",
-      "privacy": "https://sami-ror-tech01.blogspot.com/2025/12/animals-sounds.html",
+      "privacy": "privacy-animals-sounds.html",
       "icon": "assets/icons/app_3.png",
       "name": {
         "ar": "أصوات الحيوانات",
@@ -212,7 +212,7 @@
       "id": "app_4",
       "hidden": false,
       "source": "https://play.google.com/store/apps/details?id=appinventor.ai_sami00880.Al_Takathur",
-      "privacy": "https://sami-ror-tech01.blogspot.com/2025/10/blog-post.html",
+      "privacy": "privacy-al-takathur.html",
       "icon": "assets/icons/app_4.png",
       "name": {
         "ar": "التكاثر",
@@ -238,7 +238,7 @@
       "id": "app_5",
       "hidden": false,
       "source": "https://play.google.com/store/apps/details?id=appinventor.ai_sami00880.AshSharh",
-      "privacy": "https://sami-ror-tech01.blogspot.com/2025/09/blog-post.html",
+      "privacy": "privacy-ash-sharh.html",
       "icon": "assets/icons/app_5.png",
       "name": {
         "ar": "سورة الشرح",
@@ -264,7 +264,7 @@
       "id": "app_6",
       "hidden": false,
       "source": "https://play.google.com/store/apps/details?id=appinventor.ai_sami00880.flashlight",
-      "privacy": "https://sami-ror-tech01.blogspot.com/2024/03/flash-light_14.html",
+      "privacy": "privacy-flash-light.html",
       "icon": "assets/icons/app_6.png",
       "name": {
         "ar": "Flash Light المصباح",
@@ -290,7 +290,7 @@
       "id": "app_7",
       "hidden": false,
       "source": "https://play.google.com/store/apps/details?id=io.kodular.sami00880.CPU_AtoZ",
-      "privacy": "https://sami-ror-tech01.blogspot.com/2024/03/mobile-test.html",
+      "privacy": "privacy-mobile-test.html",
       "icon": "assets/icons/app_7.png",
       "name": {
         "ar": "Mobile test hardware",
@@ -316,7 +316,7 @@
       "id": "app_8",
       "hidden": false,
       "source": "https://play.google.com/store/apps/details?id=io.kodular.sami00880.tv",
-      "privacy": "https://sami-ror-tech01.blogspot.com/2024/03/battery-information.html",
+      "privacy": "privacy-battery-info.html",
       "icon": "assets/icons/app_8.png",
       "name": {
         "ar": "معلومات البطارية",
@@ -342,7 +342,7 @@
       "id": "app",
       "hidden": false,
       "source": "https://play.google.com/store/apps/details?id=com.samiror.lamha",
-      "privacy": "https://sami-ror-tech01.blogspot.com/2026/10/lamha.html",
+      "privacy": "privacy-lamha.html",
       "icon": "assets/icons/app.png",
       "name": {
         "ar": "Lamha – لمحة",
@@ -368,7 +368,7 @@
       "id": "keyvault",
       "hidden": true,
       "source": "",
-      "privacy": "https://sami-ror-tech01.blogspot.com/2026/11/keyvault.html",
+      "privacy": "privacy-keyvault.html",
       "icon": "assets/icons/keyvault.png",
       "name": {
         "ar": "KeyVault",
