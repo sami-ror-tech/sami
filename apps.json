@@ -50,6 +50,16 @@
         "microsoft": "",
         "amazon": "",
         "website": ""
+      },
+      "policy": {
+        "auto": true,
+        "page": "privacy-alfatiha.html",
+        "perms": [],
+        "note": {
+          "ar": "",
+          "en": "",
+          "de": ""
+        }
       }
     },
     {
@@ -76,6 +86,16 @@
         "microsoft": "",
         "amazon": "",
         "website": ""
+      },
+      "policy": {
+        "auto": true,
+        "page": "privacy-al-ikhlas.html",
+        "perms": [],
+        "note": {
+          "ar": "",
+          "en": "",
+          "de": ""
+        }
       }
     },
     {
@@ -102,6 +122,18 @@
         "microsoft": "",
         "amazon": "",
         "website": ""
+      },
+      "policy": {
+        "auto": true,
+        "page": "privacy-my-youtube-channel.html",
+        "perms": [
+          "internet_youtube"
+        ],
+        "note": {
+          "ar": "",
+          "en": "",
+          "de": ""
+        }
       }
     },
     {
@@ -128,6 +160,16 @@
         "microsoft": "",
         "amazon": "",
         "website": ""
+      },
+      "policy": {
+        "auto": true,
+        "page": "privacy-ayat-al-kursi.html",
+        "perms": [],
+        "note": {
+          "ar": "",
+          "en": "",
+          "de": ""
+        }
       }
     },
     {
@@ -154,6 +196,16 @@
         "microsoft": "",
         "amazon": "",
         "website": ""
+      },
+      "policy": {
+        "auto": true,
+        "page": "privacy-al-muawwidhat.html",
+        "perms": [],
+        "note": {
+          "ar": "",
+          "en": "",
+          "de": ""
+        }
       }
     },
     {
@@ -180,6 +232,16 @@
         "microsoft": "",
         "amazon": "",
         "website": ""
+      },
+      "policy": {
+        "auto": true,
+        "page": "privacy-video-player.html",
+        "perms": [],
+        "note": {
+          "ar": "",
+          "en": "",
+          "de": ""
+        }
       }
     },
     {
@@ -206,6 +268,16 @@
         "microsoft": "",
         "amazon": "",
         "website": ""
+      },
+      "policy": {
+        "auto": true,
+        "page": "privacy-animals-sounds.html",
+        "perms": [],
+        "note": {
+          "ar": "",
+          "en": "",
+          "de": ""
+        }
       }
     },
     {
@@ -232,6 +304,16 @@
         "microsoft": "",
         "amazon": "",
         "website": ""
+      },
+      "policy": {
+        "auto": true,
+        "page": "privacy-al-takathur.html",
+        "perms": [],
+        "note": {
+          "ar": "",
+          "en": "",
+          "de": ""
+        }
       }
     },
     {
@@ -258,6 +340,16 @@
         "microsoft": "",
         "amazon": "",
         "website": ""
+      },
+      "policy": {
+        "auto": true,
+        "page": "privacy-ash-sharh.html",
+        "perms": [],
+        "note": {
+          "ar": "",
+          "en": "",
+          "de": ""
+        }
       }
     },
     {
@@ -284,6 +376,16 @@
         "microsoft": "",
         "amazon": "",
         "website": ""
+      },
+      "policy": {
+        "auto": true,
+        "page": "privacy-flash-light.html",
+        "perms": [],
+        "note": {
+          "ar": "",
+          "en": "",
+          "de": ""
+        }
       }
     },
     {
@@ -310,6 +412,16 @@
         "microsoft": "",
         "amazon": "",
         "website": ""
+      },
+      "policy": {
+        "auto": true,
+        "page": "privacy-mobile-test.html",
+        "perms": [],
+        "note": {
+          "ar": "",
+          "en": "",
+          "de": ""
+        }
       }
     },
     {
@@ -320,13 +432,13 @@
       "icon": "assets/icons/app_8.png",
       "name": {
         "ar": "معلومات البطارية",
-        "en": "معلومات البطارية",
-        "de": "معلومات البطارية"
+        "en": "Battery Info",
+        "de": "Akku-Info"
       },
       "desc": {
-        "ar": "تطبيق البطارية يشير إلى معلومات عن البطارية.",
-        "en": "Battery application indicates information about the battery.",
-        "de": "Die Batterieanwendung zeigt Informationen über die Batterie an."
+        "ar": "منبّه شحن عند 80٪ وتنبيه سخونة، واختبار الشاحن والكابل، وصحة البطارية وحرارتها مباشرة، مع ودجت للشاشة الرئيسية.",
+        "en": "Charge alarm at 80%, overheat alert, charger and cable test, live battery health and temperature, plus a home-screen widget.",
+        "de": "Ladealarm bei 80 %, Hitzewarnung, Ladegerät- und Kabeltest, Akkuzustand und Temperatur live, dazu ein Widget für den Startbildschirm."
       },
       "updated": "25-08-2025",
       "age": "USK: All ages",
@@ -336,6 +448,20 @@
         "microsoft": "",
         "amazon": "",
         "website": ""
+      },
+      "policy": {
+        "auto": true,
+        "page": "privacy-battery-info.html",
+        "perms": [
+          "notifications",
+          "foreground_service",
+          "boot"
+        ],
+        "note": {
+          "ar": "يقرأ التطبيق معلومات البطارية التي يوفّرها أندرويد فقط: نسبة الشحن وحالته ومصدر الطاقة والحرارة والجهد والتيار والسعة. تُعرض على الشاشة وفي الودجت وفي التنبيهات، ولا تُرسل إلى أي مكان. الإشعارات والخدمة الأمامية تُستخدم لتنبيه اكتمال الشحن وتنبيه ارتفاع الحرارة فقط، وتعمل فقط ما دام أحد التنبيهات مفعّلاً.",
+          "en": "The app only reads battery information provided by Android: charge level and status, power source, temperature, voltage, current and capacity. It is shown on screen, in the widget and in alerts, and is never sent anywhere. Notifications and the foreground service are used only for the charge-level and high-temperature alerts, and run only while an alert is turned on.",
+          "de": "Die App liest nur Akkuinformationen, die Android bereitstellt: Ladestand und -status, Stromquelle, Temperatur, Spannung, Strom und Kapazität. Sie werden auf dem Bildschirm, im Widget und in Benachrichtigungen angezeigt und nie irgendwohin gesendet. Benachrichtigungen und der Vordergrunddienst dienen nur dem Ladestand-Alarm und der Temperaturwarnung und laufen nur, solange ein Alarm eingeschaltet ist."
+        }
       }
     },
     {
@@ -362,6 +488,16 @@
         "microsoft": "https://apps.microsoft.com/search/publisher?name=SAMI-ROR-TECH&hl=ar-SA&gl=DE",
         "amazon": "https://www.amazon.com/gp/product/B0HPBGNXC9",
         "website": ""
+      },
+      "policy": {
+        "auto": true,
+        "page": "privacy-lamha.html",
+        "perms": [],
+        "note": {
+          "ar": "",
+          "en": "",
+          "de": ""
+        }
       }
     },
     {
@@ -388,6 +524,16 @@
         "microsoft": "",
         "amazon": "",
         "website": ""
+      },
+      "policy": {
+        "auto": true,
+        "page": "privacy-keyvault.html",
+        "perms": [],
+        "note": {
+          "ar": "",
+          "en": "",
+          "de": ""
+        }
       }
     }
   ],
