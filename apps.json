@@ -60,7 +60,21 @@
           "en": "",
           "de": ""
         }
-      }
+      },
+      "page": "app-alfatiha.html",
+      "long": {
+        "ar": "سورة الفاتحة هي السورة الأولى من القرآن الكريم، وتُعرف بأسماء أخرى مثل \"أم الكتاب\" و\"السبع المثاني.\n\nالميزات الرئيسية\nتلاوة خاشعة: استمع إلى سورة الفاتحة بصوت نقي وواضح ، مما يساعدك على التدبر في آياتها.\nتفسير مبسط: يقدم التطبيق تفسيرًا موجزًا لكل آية، مستندًا إلى مصادر موثوقة، ليُسهّل فهم معانيها ومقاصدها.\nواجهة سهلة الاستخدام: تصميم أنيق وبسيط يتيح لك التنقل بسهولة بين االتلاوة والتفسير، مع التركيز على تجربة مستخدم مريحة.\nأذكار الصباح",
+        "en": "Surah Al-Fatihah is the first chapter of the Holy Quran, also known as \"Umm Al-Kitab\" (Mother of the Book) and \"As-Sab' Al-Mathani\" (The Seven Oft-Repeated Verses).\n\nKey Features:\n\nReverent Recitation: Listen to Surah Al-Fatihah in a clear and pure voice, helping you reflect upon its verses.\n\nSimplified Interpretation: The app provides a concise explanation of each verse, based on reliable sources, to facilitate understanding its meanings and objectives.\nUser-Friendly Interface: A sleek and simple design allows you to easily navigate between recitation and interpretation, focusing on a comfortable user experience.\n\nMorning Adhkar (Remembrances)",
+        "de": "Die Sure Al-Fatiha ist das erste Kapitel des Heiligen Korans und wird auch „Umm Al-Kitab“ (Mutter des Buches) und „As-Sab' Al-Mathani“ (Die sieben oft wiederholten Verse) genannt.\n\nHauptmerkmale:\n\nEhrfürchtige Rezitation: Hören Sie die Sure Al-Fatiha in klarer und reiner Stimme und vertiefen Sie sich in die Verse.\n\nVereinfachte Interpretation: Die App bietet eine prägnante Erklärung jedes Verses, basierend auf zuverlässigen Quellen, um das Verständnis seiner Bedeutung und Ziele zu erleichtern.\nBenutzerfreundliche Oberfläche: Das elegante und einfache Design ermöglicht eine intuitive Navigation zwischen Rezitation und Interpretation und sorgt für eine komfortable Benutzererfahrung.\n\nMorgengebet (Adhkar)"
+      },
+      "shots": [
+        "assets/shots/app_2/1.webp",
+        "assets/shots/app_2/2.webp",
+        "assets/shots/app_2/3.webp",
+        "assets/shots/app_2/4.webp",
+        "assets/shots/app_2/5.webp",
+        "assets/shots/app_2/6.webp"
+      ]
     },
     {
       "id": "alikhlas",
@@ -96,7 +110,20 @@
           "en": "",
           "de": ""
         }
-      }
+      },
+      "page": "app-al-ikhlas.html",
+      "long": {
+        "ar": "سورة الإخلاص هي سورة مكية من المفصل، وهي سورة قصيرة من أربع آيات تتحدث عن توحيد الله تعالى وصفاته المطلقة. اسمها يعكس كونها خالصة في صفة الله، خالصة في توحيد الله، وتخلص قارئها من الشرك والنار. نزلت رداً على سؤال المشركين عن نسب الله تعالى، وتميزت بالتفرد في وصف الله عز وجل، وهي من أعظم سور القرآن.",
+        "en": "Surat Al-Ikhlas is a Meccan surah from the Mufassal. It is a short surah of four verses that discusses the oneness of God Almighty and His absolute attributes. Its name reflects its purity in the attributes of God, its purity in the Oneness of God, and its deliverance from polytheism and Hellfire. It was revealed in response to the polytheists' question about God Almighty's lineage. It is distinguished by its unique description of God Almighty, and it is one of the greatest surahs of the Qur'an.",
+        "de": "Surat Al-Ikhlas ist eine mekkanische Sure aus dem Mufassal. Es handelt sich um eine kurze Sure mit vier Versen, die die Einheit Gottes und seine absoluten Eigenschaften behandelt. Ihr Name spiegelt die Reinheit der Eigenschaften Gottes, die Reinheit der Einheit Gottes und die Befreiung von Polytheismus und Höllenfeuer wider. Sie wurde als Antwort auf die Frage der Polytheisten nach der Abstammung Gottes offenbart. Sie zeichnet sich durch ihre einzigartige Beschreibung des allmächtigen Gottes aus und ist eine der bedeutendsten Suren des Korans."
+      },
+      "shots": [
+        "assets/shots/alikhlas/1.webp",
+        "assets/shots/alikhlas/2.webp",
+        "assets/shots/alikhlas/3.webp",
+        "assets/shots/alikhlas/4.webp",
+        "assets/shots/alikhlas/5.webp"
+      ]
     },
     {
       "id": "my_youtube_channel",
@@ -134,7 +161,19 @@
           "en": "",
           "de": ""
         }
-      }
+      },
+      "page": "app-my-youtube-channel.html",
+      "long": {
+        "ar": "برنامج لعرض قناتي على منصة اليوتيوب وسهولة الوصول الى قناتي ولعدم البحث و تضيع وقتك في البحث\n\n\"A program to display my YouTube channel and make it easy to access, so you don't have to waste time searching for it.\"",
+        "en": "A program to display my YouTube channel and make it easy to access, so you don't have to waste time searching for it.",
+        "de": "Ein Programm, um meinen YouTube-Kanal anzuzeigen und leicht zugänglich zu machen, sodass Sie keine Zeit mit der Suche danach verschwenden müssen."
+      },
+      "shots": [
+        "assets/shots/my_youtube_channel/1.webp",
+        "assets/shots/my_youtube_channel/2.webp",
+        "assets/shots/my_youtube_channel/3.webp",
+        "assets/shots/my_youtube_channel/4.webp"
+      ]
     },
     {
       "id": "al_kursi",
@@ -170,7 +209,19 @@
           "en": "",
           "de": ""
         }
-      }
+      },
+      "page": "app-ayat-al-kursi.html",
+      "long": {
+        "ar": "آية الكرسي هو تطبيق مجاني\nآية الكرسي كاملة\nآية الكرسي مكتوبة بخط واضح وكبير\nآية الكرسي بالصوت والترتيل\nيصنف التطبيق تحت قسم التعليم.\nآية الكرسي هي الآية رقم 255 من سورة البقرة في القرآن الكريم، وتعرف أيضًا بآية العرش.",
+        "en": "Ayat al-Kursi is a free application\nThe complete verse of the chair\nAyat al-Kursi is written in large, clear font\nAyat Al-Kursi with audio and recitation\nThe app is categorized in the “Education” section.\nThe Throne Verse is verse number 255 of Surah Al-Baqarah in the Holy Quran and is also called the Throne Verse.",
+        "de": "Ayat al-Kursi ist eine kostenlose Anwendung\nAyat al-Kursi abgeschlossen\nAyat al-Kursi ist in großer, klarer Schrift geschrieben\nAyat Al-Kursi mit Audio und Rezitation\nDie Bewerbung ist im Bereich „Bildung“ eingeordnet.\nDer Thronvers ist der 255. Vers der Sure Al-Baqarah im Heiligen Koran und wird auch als Thronvers bezeichnet."
+      },
+      "shots": [
+        "assets/shots/al_kursi/1.webp",
+        "assets/shots/al_kursi/2.webp",
+        "assets/shots/al_kursi/3.webp",
+        "assets/shots/al_kursi/4.webp"
+      ]
     },
     {
       "id": "verses",
@@ -206,7 +257,22 @@
           "en": "",
           "de": ""
         }
-      }
+      },
+      "page": "app-al-muawwidhat.html",
+      "long": {
+        "ar": "تطبيق \"المعوذات الثلاث\" أداة بسيطة وفعالة تساعدك على إدراج قراءة المعوذات في روتينك اليومي. سورة الإخلاص، والفلق، والناس من أعظم سور القرآن الكريم، تُقرأ للتحصين والحماية من كل مكروه — من السحر والعين والحسد ووسوسة الشيطان. هذا التطبيق رفيقك الروحي، يسهّل عليك قراءتها والاستماع إليها والتدبر في تفسيرها في أي وقت ومكان.\n\nالميزات الرئيسية\n\n• تصميم بسيط وواجهة سهلة الاستخدام: شاشة مريحة للعين تتيح لك التركيز على القراءة والذكر دون تشتيت، مع إمكانية تكبير حجم الخط أو تصغيره حسب راحتك.\n\n• النص القرآني الواضح: نص سورة الإخلاص وسورة الفلق وسورة الناس بخط واضح مشكّل، مناسب لجميع الأعمار.\n\n• الاستماع الصوتي: تلاوة المعوذات بصوت عذب ومؤثر، مع تظليل الآية التي تُتلى لحظة بلحظة لتتابع القراءة بسهولة حتى لو انشغلت عن الشاشة.\n\n• تفسير ميسّر: شرح مبسّط لمعاني الآيات آية آية، يعينك على فهم ما تقرأ لا حفظه فقط.\n\n• أهمية وفضائل المعوذات الثلاث: صفحة مخصصة تجمع فضلها والأحاديث الصحيحة الواردة فيها.\n\n• أذكار النوم: أدعية وأذكار قبل النوم مع إمكانية الاستماع إليها، لتختم يومك بذكر الله.\n\n• يعمل في الخلفية: تابع التلاوة وأنت تستخدم تطبيقات أخرى، والإشعار يعيدك لنفس الشاشة بلمسة واحدة.\n\nحمّل تطبيق المعوذات الثلاث اليوم، واجعله رفيقك في التحصين اليومي، والرقية الشرعية، وقراءة القرآن، وأذكار الصباح والمساء والنوم.",
+        "en": "The \"Three Protective Surahs\" app is a simple and effective tool to help you incorporate the recitation of these three surahs into your daily routine. Surah Al-Ikhlas, Surah Al-Falaq, and Surah An-Nas are among the greatest chapters of the Holy Quran, recited for protection and fortification against all harm—from magic, the evil eye, envy, and the whispers of Satan. This app is your spiritual companion, making it easy for you to read, listen to, and reflect upon their interpretation anytime, anywhere.\n\nKey Features\n\n• Simple Design and User-Friendly Interface: An eye-friendly screen allows you to focus on reading and remembrance without distractions, with the ability to increase or decrease the font size as you prefer.\n\n• Clear Quranic Text: The text of Surah Al-Ikhlas, Surah Al-Falaq, and Surah An-Nas is presented in a clear, diacritical font, suitable for all ages.\n\n• Audio Recitation: The three protective surahs are recited in a melodious and moving voice, with the verse being highlighted in real time so you can easily follow along even when your eyes are turned away from the screen.\n\n• Simplified Explanation: A clear and concise explanation of the meanings of each verse, helping you understand what you read, not just memorize it.\n\n• The Importance and Virtues of the Three Protective Surahs: A dedicated page highlighting their virtues and the authentic hadiths related to them.\n\n• Sleep Remembrance: Supplications and remembrances to recite before sleep, with the option to listen to them, allowing you to conclude your day with remembrance of God.\n\n• Background Operation: Continue reciting while using other apps; a notification returns you to the same screen with a single tap.\n\nDownload the Three Protective Surahs app today and make it your companion for daily protection, Ruqyah (Islamic healing), Quran recitation, and morning, evening, and bedtime remembrances.",
+        "de": "Die App „Drei schützende Suren“ ist ein einfaches und effektives Hilfsmittel, um die Rezitation dieser drei Suren in Ihren Alltag zu integrieren. Sure Al-Ikhlas, Sure Al-Falaq und Sure An-Nas gehören zu den bedeutendsten Kapiteln des Heiligen Korans und werden zum Schutz und zur Stärkung vor jeglichem Schaden rezitiert – vor Magie, dem bösen Blick, Neid und den Einflüsterungen Satans. Diese App ist Ihr spiritueller Begleiter und ermöglicht es Ihnen, die Suren jederzeit und überall zu lesen, anzuhören und über ihre Interpretation nachzudenken.\n\nHauptmerkmale\n\n• Schlichtes Design und benutzerfreundliche Oberfläche: Ein augenschonender Bildschirm ermöglicht Ihnen ungestörtes Lesen und Rezitieren. Die Schriftgröße lässt sich nach Belieben anpassen.\n\n• Klarer Korantext: Der Text der Suren Al-Ikhlas, Al-Falaq und An-Nas wird in einer klaren, diakritischen Schriftart dargestellt, die für alle Altersgruppen geeignet ist.\n\n• Audio-Rezitation: Die drei Schutzsuren werden mit melodischer und ergreifender Stimme rezitiert. Der jeweilige Vers wird in Echtzeit hervorgehoben, sodass Sie ihm auch dann problemlos folgen können, wenn Sie den Blick vom Bildschirm abwenden.\n\n• Vereinfachte Erklärung: Eine klare und prägnante Erklärung der Bedeutung jedes Verses hilft Ihnen, das Gelesene zu verstehen und nicht nur auswendig zu lernen.\n\n• Bedeutung und Vorzüge der drei Schutzsuren: Eine eigene Seite, die ihre Vorzüge und die authentischen Hadithe dazu erläutert.\n\n• Einschlafritual: Bittgebete und Erinnerungen zum Rezitieren vor dem Schlafengehen, optional auch als Hörbeispiel, um den Tag mit dem Gedenken an Gott ausklingen zu lassen.\n\n• Hintergrundnutzung: Rezitieren Sie weiter, während Sie andere Apps verwenden. Mit einem einzigen Tippen gelangen Sie durch eine Benachrichtigung wieder zum vorherigen Bildschirm.\n\nLaden Sie noch heute die App „Drei schützende Suren“ herunter und nutzen Sie sie als Begleiter für Ihren täglichen Schutz, Ruqyah (islamische Heilung), Koranrezitation sowie Morgen-, Abend- und Schlafenszeitgebete."
+      },
+      "shots": [
+        "assets/shots/verses/1.webp",
+        "assets/shots/verses/2.webp",
+        "assets/shots/verses/3.webp",
+        "assets/shots/verses/4.webp",
+        "assets/shots/verses/5.webp",
+        "assets/shots/verses/6.webp",
+        "assets/shots/verses/7.webp"
+      ]
     },
     {
       "id": "video_player",
@@ -242,7 +308,19 @@
           "en": "",
           "de": ""
         }
-      }
+      },
+      "page": "app-video-player.html",
+      "long": {
+        "ar": "Video Player أداة قوية لتشغيل الفيديو تتيح لك الاستمتاع بمقاطع الفيديو المفضلة لديك على جهاز Android الخاص بك.\nVideo Player  هذا التطبيق مثاليًا للمستخدمين العاديين والمحترفين.",
+        "en": "Video Player is a powerful video playing tool that allows you to enjoy your favorite videos on your Android device.\nVideo Player This application is ideal for both casual and professional users.",
+        "de": "Video Player ist ein leistungsstarkes Tool zum Abspielen von Videos, mit dem Sie Ihre Lieblingsvideos auf Ihrem Android-Gerät genießen können.\nVideoplayer Diese Anwendung ist sowohl für Gelegenheits- als auch für professionelle Benutzer ideal."
+      },
+      "shots": [
+        "assets/shots/video_player/1.webp",
+        "assets/shots/video_player/2.webp",
+        "assets/shots/video_player/3.webp",
+        "assets/shots/video_player/4.webp"
+      ]
     },
     {
       "id": "app_3",
@@ -278,7 +356,23 @@
           "en": "",
           "de": ""
         }
-      }
+      },
+      "page": "app-animals-sounds.html",
+      "long": {
+        "ar": "جودة صوت استثنائية: تسجيلات حقيقية ونقية تمنح الطفل تجربة واقعية.\n\nواجهة بسيطة: تصميم ذكي وسهل الاستخدام مخصص للأطفال ليتصفحوا التطبيق بأنفسهم.\n\nتعلم باللغات: أسماء الحيوانات مكتوبة ومسموعة لمساعدة الطفل على تنمية مهاراته اللغوية\n\nبدون إنترنت: يعمل في أي مكان وزمان دون الحاجة لاتصال بالشبكة.",
+        "en": "Premium Sound: Crystal-clear, real recordings for a lifelike experience.\n\nKid-Friendly: A simple, smart design built for independent play.\n\nBilingual Learning: Written and spoken names to boost language skills.\n\nOffline Access: Works anytime, anywhere—no internet required.",
+        "de": "Hervorragende Klangqualität: Realistische und klare Aufnahmen bieten Kindern ein authentisches Erlebnis.\n\nEinfache Benutzeroberfläche: Dank des intelligenten und benutzerfreundlichen Designs können Kinder die App selbstständig bedienen.\n\nLernen in mehreren Sprachen: Tiernamen werden sowohl geschrieben als auch gesprochen präsentiert, um die Sprachentwicklung von Kindern zu fördern.\n\nOffline nutzbar: Funktioniert jederzeit und überall ohne Internetverbindung."
+      },
+      "shots": [
+        "assets/shots/app_3/1.webp",
+        "assets/shots/app_3/2.webp",
+        "assets/shots/app_3/3.webp",
+        "assets/shots/app_3/4.webp",
+        "assets/shots/app_3/5.webp",
+        "assets/shots/app_3/6.webp",
+        "assets/shots/app_3/7.webp",
+        "assets/shots/app_3/8.webp"
+      ]
     },
     {
       "id": "app_4",
@@ -314,7 +408,21 @@
           "en": "",
           "de": ""
         }
-      }
+      },
+      "page": "app-al-takathur.html",
+      "long": {
+        "ar": "🕌 تدبر سورة التكاثر: تطبيق القرآن الكريم والتفسير\nهل ألهاك التكاثر عن طاعة ربك؟ 💡 تطبيق \"تدبر سورة التكاثر\" هو بوابتك لفهم عميق وتدبر آيات هذه السورة العظيمة (السورة 102 من القرآن الكريم)، التي توجه إنذاراً شديداً حول خطورة الانشغال بجمع المال والجاه والتفاخر بهما حتى زيارة المقابر.\n✨ مميزات التطبيق:\nالقارئ الصوتي: استمع إلى تلاوة خاشعة لآيات سورة التكاثر بصوت أشهر القراء.\nنص قرآني واضح: عرض آيات السورة بخط عربي جلي ومريح للعين (كما يظهر في الصورة المرفقة).\nالتفسير الميسر: افهم معنى الآيات بدقة وسهولة من خلال تفسير مبسط ومختصر (كما أشرت في زر التطبيق).\nوبعض الادعية من القرآن.\nالتذكير والموعظة: ركز على رسالة السورة الأساسية: \"أَلْهَاكُمُ التَّكَاثُرُ ۝ حَتَّى زُرْتُمُ الْمَقَابِرَ\".\nتصميم مريح: واجهة مستخدم بسيطة وجذابة تسهل القراءة والتدبر.",
+        "en": "🕌 Reflecting on Surah At-Takathur: The Holy Quran and Interpretation App\n\nHas the pursuit of worldly gain distracted you from obeying your Lord? 💡 The \"Reflecting on Surah At-Takathur\" app is your gateway to a deep understanding and contemplation of the verses of this great Surah (Surah 102 of the Holy Quran), which delivers a stern warning about the dangers of being preoccupied with accumulating wealth and status, and boasting about them, even to the point of visiting graves.\n\n✨ App Features:\n\nAudio Recitation: Listen to a reverent recitation of the verses of Surah At-Takathur by renowned reciters.\n\nClear Quranic Text: The verses of the Surah are displayed in clear and easy-to-read Arabic script (as shown in the attached image).\n\nSimplified Interpretation: Understand the meaning of the verses accurately and easily through a simple and concise interpretation (as indicated on the app button).\n\nAnd some supplications from the Quran.\n\nReminder and Admonition: Focus on the Surah's central message: \"The pursuit of worldly gain has distracted you until you visited the graves.\"\n\nUser-Friendly Design: A simple and attractive user interface facilitates reading and reflection.",
+        "de": "🕌 Betrachtungen zur Sure At-Takathur: Die App „Der Heilige Koran und seine Interpretation“\n\nHat dich das Streben nach weltlichem Gewinn davon abgehalten, deinem Herrn zu gehorchen? 💡 Die App „Betrachtungen zur Sure At-Takathur“ öffnet dir den Zugang zu einem tiefen Verständnis und zur Kontemplation der Verse dieser großartigen Sure (Sure 102 des Heiligen Korans). Sie warnt eindringlich vor den Gefahren, die mit der Gier nach Reichtum und Status und dem Prahlen damit einhergehen – bis hin zum Besuch von Gräbern.\n\n✨ App-Funktionen:\n\nAudio-Rezitation: Lausche einer ehrfurchtsvollen Rezitation der Verse der Sure At-Takathur durch renommierte Rezitatoren.\n\nKlarer Korantext: Die Verse der Sure werden in klarer und gut lesbarer arabischer Schrift angezeigt (siehe beigefügtes Bild).\n\nVereinfachte Auslegung: Verstehen Sie die Bedeutung der Verse präzise und leicht durch eine einfache und prägnante Auslegung (wie auf dem App-Button angezeigt).\n\nUnd einige Bittgebete aus dem Koran.\n\nErinnerung und Mahnung: Konzentrieren Sie sich auf die zentrale Botschaft der Sure: „Das Streben nach weltlichem Gewinn hat euch abgelenkt, bis ihr die Gräber besucht habt.“\n\nBenutzerfreundliches Design: Eine einfache und ansprechende Benutzeroberfläche erleichtert das Lesen und Nachdenken."
+      },
+      "shots": [
+        "assets/shots/app_4/1.webp",
+        "assets/shots/app_4/2.webp",
+        "assets/shots/app_4/3.webp",
+        "assets/shots/app_4/4.webp",
+        "assets/shots/app_4/5.webp",
+        "assets/shots/app_4/6.webp"
+      ]
     },
     {
       "id": "app_5",
@@ -350,7 +458,21 @@
           "en": "",
           "de": ""
         }
-      }
+      },
+      "page": "app-ash-sharh.html",
+      "long": {
+        "ar": "تطبيق \"سورة الشرح\" هو رفيقك المثالي لفهم وتدبر هذه السورة العظيمة. يجمع التطبيق بين **التلاوة الصوتية النقية** بصوت نخبة من القراء، و**نص السورة الواضح** لسهولة القراءة والمتابعة.\n\nلا يقتصر التطبيق على ذلك، بل يقدم **تفسيراً شاملاً ومبسطاً** للآيات، يوضح معانيها العميقة.\nكما يسلط الضوء على **أهمية السورة وفضلها** في بث الطمأنينة في القلوب وتذكير المؤمنين بأن بعد كل عسر يسراً.\n\nسواء كنت تبحث عن **تلاوة تهدئ روحك**، أو **تفسير يثري عقلك**، أو **بعض الأدعية فهذا هو طلبك",
+        "en": "The \"Surah Ash-Sharh\" app is your ideal companion for understanding and reflecting upon this magnificent Surah. The app combines pure audio recitation by a selection of renowned reciters with a clear text for easy reading and comprehension.\n\nFurthermore, the app offers a comprehensive and simplified interpretation of the verses, elucidating their profound meanings.\n\nIt also highlights the Surah's importance and virtue in bringing tranquility to hearts and reminding believers that after every hardship comes ease.\n\nWhether you're looking for a recitation to soothe your soul, an interpretation to enrich your mind, or some supplications, this is the app for you.",
+        "de": "Die App „Sure Asch-Schar“ ist Ihr idealer Begleiter, um diese großartige Sure zu verstehen und darüber nachzudenken. Die App kombiniert reine Audio-Rezitationen von renommierten Rezitatoren mit einem klaren Text für leichtes Lesen und Verstehen.\n\nDarüber hinaus bietet die App eine umfassende und verständliche Interpretation der Verse, die deren tiefgründige Bedeutung erläutert.\n\nSie hebt auch die Bedeutung und den Wert der Sure hervor, die dem Herzen Frieden schenkt und Gläubige daran erinnert, dass nach jeder Schwierigkeit Erleichterung kommt.\n\nOb Sie eine Rezitation zur Beruhigung Ihrer Seele, eine Interpretation zur Bereicherung Ihres Geistes oder Bittgebete suchen – diese App ist genau das Richtige für Sie."
+      },
+      "shots": [
+        "assets/shots/app_5/1.webp",
+        "assets/shots/app_5/2.webp",
+        "assets/shots/app_5/3.webp",
+        "assets/shots/app_5/4.webp",
+        "assets/shots/app_5/5.webp",
+        "assets/shots/app_5/6.webp"
+      ]
     },
     {
       "id": "app_6",
@@ -386,7 +508,20 @@
           "en": "",
           "de": ""
         }
-      }
+      },
+      "page": "app-flash-light.html",
+      "long": {
+        "ar": "المصباح برنامج صغير الحجم و مناسب لجميع الاجهزة وهو برنامج تشغيل الاضائة LED لاجهزة الهاتف",
+        "en": "The flashlight is a small, user-friendly program suitable for all devices; it's an LED flashlight app for mobile phones.",
+        "de": "Ein kleines Programm, das für alle Geräte geeignet und völlig kostenlos ist. Es handelt sich um ein LED-Beleuchtungstreiberprogramm"
+      },
+      "shots": [
+        "assets/shots/app_6/1.webp",
+        "assets/shots/app_6/2.webp",
+        "assets/shots/app_6/3.webp",
+        "assets/shots/app_6/4.webp",
+        "assets/shots/app_6/5.webp"
+      ]
     },
     {
       "id": "app_7",
@@ -422,7 +557,18 @@
           "en": "",
           "de": ""
         }
-      }
+      },
+      "page": "app-mobile-test.html",
+      "long": {
+        "ar": "كل ما كنت تود معرفته حول جهازك الأندرويد.\nكما يقدم Mobile test تفاصيل البطارية: مستواها و حالتها، درجة الحرارة،وما إلى ذلك. بل أفضل من ذلك.\nلا يتطلب Mobile test أية تراخيص خاصة لولوج و عرض هذه المعلومات.\nMobile test هي اداة مجانية كليا تساعدك على التعرف على كل المعلومات المتعلقة بالآليات الداخلية\n(هاردوير.hardware)لجهازك.",
+        "en": "Everything you need to know about your Android device.\nMobile phone tester also provides battery details: its level, status, temperature, etc. It's even better than that.\nMobile Test does not require any special licenses to access and view this information.\nMobile Test is a free tool that helps you find out all the information about the internal mechanisms\n(hardware) for your device.",
+        "de": "Alles, was Sie über Ihr Android-Gerät wissen müssen.\nDer Mobiltelefontester liefert auch Akkudetails: Füllstand, Status, Temperatur usw. Es ist sogar noch besser.\nMobile Test erfordert keine speziellen Lizenzen, um auf diese Informationen zuzugreifen und sie anzuzeigen.\nMobile Test ist ein kostenloses Tool, mit dem Sie alle Informationen über die internen Mechanismen herausfinden können\n(Hardware) für Ihr Gerät."
+      },
+      "shots": [
+        "assets/shots/app_7/1.webp",
+        "assets/shots/app_7/2.webp",
+        "assets/shots/app_7/3.webp"
+      ]
     },
     {
       "id": "app_8",
@@ -462,7 +608,17 @@
           "en": "The app only reads battery information provided by Android: charge level and status, power source, temperature, voltage, current and capacity. It is shown on screen, in the widget and in alerts, and is never sent anywhere. Notifications and the foreground service are used only for the charge-level and high-temperature alerts, and run only while an alert is turned on.",
           "de": "Die App liest nur Akkuinformationen, die Android bereitstellt: Ladestand und -status, Stromquelle, Temperatur, Spannung, Strom und Kapazität. Sie werden auf dem Bildschirm, im Widget und in Benachrichtigungen angezeigt und nie irgendwohin gesendet. Benachrichtigungen und der Vordergrunddienst dienen nur dem Ladestand-Alarm und der Temperaturwarnung und laufen nur, solange ein Alarm eingeschaltet ist."
         }
-      }
+      },
+      "page": "app-battery-info.html",
+      "long": {
+        "ar": "مع تطبيق معلومات البطارية سوف تعرف عن حالة بطارية جهازك من نسبة الشحن وجودت البطارية ودرجة حرارة البطارية وفولت البطارية",
+        "en": "With the battery information application, you will know about the battery status of your device, including the charging percentage, battery quality, battery temperature, and battery voltage",
+        "de": "Mit der Batterieinformationsanwendung erfahren Sie den Batteriestatus Ihres Geräts, einschließlich Ladeprozentsatz, Batteriequalität, Batterietemperatur und Batteriespannung"
+      },
+      "shots": [
+        "assets/shots/app_8/1.webp",
+        "assets/shots/app_8/2.webp"
+      ]
     },
     {
       "id": "app",
@@ -498,7 +654,23 @@
           "en": "",
           "de": ""
         }
-      }
+      },
+      "page": "app-lamha.html",
+      "long": {
+        "ar": "لمحة تحوّل جوالك أو جهازك اللوحي أو تلفازك إلى شاشة معلومات أنيقة وهادئة. نظرة واحدة وترى الوقت والطقس ومواعيدك، بخلفيات متحركة جميلة، وبدون أي تعقيد.\n\nأبرز ما فيها:\n\n● ساعة وتاريخ كبيران وواضحان على جانبي الساعة، مع التاريخ الهجري اختيارياً\n● خلفية «مباشر»: سماء تتبع الوقت الحقيقي وطقس مدينتك، بالشمس والقمر بطوره الحقيقي والنجوم والغيوم والمطر والثلج\n● شريط «حدث في مثل هذا اليوم» أسفل الشاشة يعرض أحداثاً تاريخية وقعت في هذا التاريخ\n● طقس متحرك: الحالة الحالية في شريط صغير، مع بطاقة توقعات (الإحساس الحراري، الرياح، الرطوبة، الساعات القادمة والأيام الثلاثة القادمة)\n● جودة الهواء وحبوب اللقاح ومؤشر الأشعة فوق البنفسجية\n● مواعيد وملاحظات: بتكرار أسبوعي أو سنوي، مع تذكير مساء اليوم السابق للموعد\n● أعياد الميلاد: صفحة خاصة بها لتتذكر من تحب\n● إطار صور: حتى 6 صور من صورك تُعرض كاملة بدون قصّ\n● مواقيت الصلاة والأذان وأذكار الصباح والمساء: خيارية بالكامل، فعّلها فقط إن أردتها\n● تحذيرات الكوارث في ألمانيا (NINA): خيارية. على الجوال إشعار بصوت إنذار لا يزول حتى تضغط «فهمت، شكراً لك»، وعلى التلفاز شريط تحذير منفصل مع صوت تنبيه قصير. خدمة إضافية غير رسمية ولا تغني عن تطبيق NINA الرسمي\n● خلفيات وثيمات وأصوات تختارها بنفسك، وتدعم 9 لغات\n\nعلى التلفاز:\n● تعمل على Fire TV وAndroid TV كشاشة توقف (شاشة سكون) فتتحول شاشتك المعطّلة إلى لوحة معلومات\n● تتحكم بها من الجوال أو من الحاسوب (تطبيق ويندوز المرافق) على الشبكة المنزلية نفسها، بدون أي حساب\n\nخصوصيتك:\n● لا حساب ولا تسجيل دخول\n● موقعك التقريبي يُستخدم فقط لجلب الطقس ومواقيت الصلاة، وتستطيع بدلاً من ذلك إدخال المدينة بنفسك\n● مواعيدك وصورك وملاحظاتك تبقى على جهازك\n\nجرّبها، وإن أعجبتك فمشاركتك لها وتقييمك لها يعنيان لنا الكثير.",
+        "en": "Lamha turns your phone, tablet or TV into a calm, elegant information screen. One glance shows the time, the weather and your appointments, on beautiful animated backgrounds, with no fuss.\n\nHighlights:\n\n● Large, clear clock with the date beside it, and the Hijri date as an option\n● “Live” background: a sky that follows the real time and weather of your city, with the sun, the real phase of the moon, stars, clouds, rain and snow\n● An “On this day” strip along the bottom shows historical events that happened on today’s date\n● Animated weather: current conditions in a small strip, plus a forecast card (feels-like, wind, humidity, next hours and next 3 days)\n● Air quality, pollen and UV index\n● Appointments and notes: repeat weekly or yearly, with a reminder the evening before\n● Birthdays: their own page, so you never forget the people you love\n● Photo frame: up to 6 of your pictures, shown whole, never cropped\n● Prayer times, adhan and morning/evening adhkar: completely optional, switch them on only if you want them\n● Disaster warnings for Germany (NINA): optional. On the phone, a notification with an alarm sound stays until you tap \"Understood, thank you\"; on TV, a separate warning strip with a short alert sound. An extra, unofficial service that does not replace the official NINA app\n● Backgrounds, themes and sounds of your choice, in 9 languages\n\nOn TV:\n● Works on Fire TV and Android TV as a screen saver, so your idle screen becomes an information board\n● Control it from your phone or from a PC (the companion Windows app) on the same home network, no account needed\n\nYour privacy:\n● No account, no sign-in\n● Your approximate location is used only to fetch weather and prayer times; you can enter a city by hand instead\n● Your appointments, photos and notes stay on your device\n\nGive it a try, and if you like it, sharing and rating it means a lot to us.",
+        "de": "Lamha verwandelt Ihr Handy, Tablet oder Ihren Fernseher in einen ruhigen, eleganten Infobildschirm. Ein Blick genügt: Uhrzeit, Wetter und Termine, vor schönen animierten Hintergründen und ganz ohne Schnickschnack.\n\nDas Wichtigste:\n\n● Große, gut lesbare Uhr mit dem Datum daneben, auf Wunsch mit Hidschri-Datum\n● Hintergrund „Live“: ein Himmel nach echter Uhrzeit und Wetter Ihrer Stadt, mit Sonne, echter Mondphase, Sternen, Wolken, Regen und Schnee\n● Ein Streifen „An diesem Tag“ am unteren Rand zeigt historische Ereignisse des heutigen Datums\n● Animiertes Wetter: aktuelle Lage in einem kleinen Streifen und eine Vorhersagekarte (gefühlte Temperatur, Wind, Luftfeuchtigkeit, nächste Stunden und nächste 3 Tage)\n● Luftqualität, Pollen und UV-Index\n● Termine und Notizen: wöchentlich oder jährlich wiederholbar, mit einer Erinnerung am Abend davor\n● Geburtstage: eine eigene Seite, damit Sie keinen vergessen\n● Bilderrahmen: bis zu 6 eigene Fotos, vollständig und ohne Zuschnitt\n● Gebetszeiten, Adhan und Adhkar am Morgen und Abend: komplett optional, nur aktivieren, wenn Sie möchten\n● Katastrophenwarnungen für Deutschland (NINA): optional. Auf dem Handy bleibt eine Benachrichtigung mit Alarmton, bis Sie auf „Verstanden, danke“ tippen; auf dem Fernseher erscheint ein eigener Warnstreifen mit kurzem Warnton. Ein zusätzlicher, inoffizieller Dienst, der die offizielle NINA-App nicht ersetzt\n● Hintergründe, Designs und Töne nach Wahl, in 9 Sprachen\n\nAuf dem Fernseher:\n● Läuft auf Fire TV und Android TV als Bildschirmschoner, sodass aus dem Ruhebildschirm eine Infotafel wird\n● Steuerung per Handy oder PC (die Windows-Begleit-App) im selben Heimnetz, ganz ohne Konto\n\nIhre Privatsphäre:\n● Kein Konto, keine Anmeldung\n● Ihr ungefährer Standort wird nur für Wetter und Gebetszeiten verwendet; Sie können stattdessen eine Stadt von Hand eingeben\n● Termine, Fotos und Notizen bleiben auf Ihrem Gerät\n\nProbieren Sie es aus, und wenn es Ihnen gefällt, freuen wir uns über Weiterempfehlung und Bewertung."
+      },
+      "shots": [
+        "assets/shots/app/1.webp",
+        "assets/shots/app/2.webp",
+        "assets/shots/app/3.webp",
+        "assets/shots/app/4.webp",
+        "assets/shots/app/5.webp",
+        "assets/shots/app/6.webp",
+        "assets/shots/app/7.webp",
+        "assets/shots/app/8.webp"
+      ]
     },
     {
       "id": "keyvault",
@@ -534,7 +706,14 @@
           "en": "",
           "de": ""
         }
-      }
+      },
+      "page": "app-keyvault.html",
+      "long": {
+        "ar": "",
+        "en": "",
+        "de": ""
+      },
+      "shots": []
     }
   ],
   "stores": [

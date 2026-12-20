@@ -48,7 +48,10 @@
     var icon = safeUrl(app.icon);
     if (icon) c.appendChild(node('img', { src: icon, alt: name, 'class': 'app-icon', width: '84', height: '84', loading: 'lazy', decoding: 'async' }));
     var h = node('h3');
-    if (links.length) {
+    var page = safeUrl(app.page);
+    if (page) {
+      h.appendChild(node('a', { href: page }, name));
+    } else if (links.length) {
       h.appendChild(node('a', { href: links[0][1], target: '_blank', rel: 'noopener' }, name));
     } else { h.textContent = name; }
     c.appendChild(h);
@@ -63,6 +66,7 @@
     links.forEach(function (l) {
       c.appendChild(node('a', { 'class': 'btn', href: l[1], target: '_blank', rel: 'noopener' }, lab[l[0]] || l[0]));
     });
+    if (page) c.appendChild(node('a', { 'class': 'priv-link more-link', href: page }, lab.more || 'Details'));
     var pv = safeUrl(app.privacy);
     if (pv) c.appendChild(node('a', { 'class': 'priv-link', href: pv, target: '_blank', rel: 'noopener' }, lab.privacy || 'Privacy policy'));
     return c;
