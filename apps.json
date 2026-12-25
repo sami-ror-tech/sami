@@ -714,6 +714,49 @@
         "de": ""
       },
       "shots": []
+    },
+    {
+      "id": "nooralqoloub",
+      "hidden": true,
+      "source": "",
+      "privacy": "privacy-noor-al-qoloub.html",
+      "icon": "assets/icons/nooralqoloub.png",
+      "name": {
+        "ar": "نور القلوب",
+        "en": "Noor Al-Qulub",
+        "de": ""
+      },
+      "desc": {
+        "ar": "أذكار وتلاوات وأسماء الله الحسنى والقبلة.",
+        "en": "Adhkar, recitations, the Names of Allah and the qibla.",
+        "de": "Adhkar, Rezitationen, die Namen Allahs und die Qibla."
+      },
+      "updated": "",
+      "age": "",
+      "platform": "",
+      "links": {
+        "google_play": "",
+        "microsoft": "",
+        "amazon": "",
+        "website": ""
+      },
+      "policy": {
+        "auto": true,
+        "page": "privacy-noor-al-qoloub.html",
+        "perms": [],
+        "note": {
+          "ar": "",
+          "en": "",
+          "de": ""
+        }
+      },
+      "page": "app-noor-al-qoloub.html",
+      "long": {
+        "ar": "",
+        "en": "",
+        "de": ""
+      },
+      "shots": []
     }
   ],
   "stores": [
