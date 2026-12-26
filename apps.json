@@ -757,6 +757,58 @@
         "de": ""
       },
       "shots": []
+    },
+    {
+      "id": "noor_al_qulub",
+      "hidden": false,
+      "source": "",
+      "privacy": "privacy-noor-al-qoloub.html",
+      "icon": "assets/icons/noor_al_qulub.png",
+      "name": {
+        "ar": "نور القلوب",
+        "en": "Noor Al-Qulub",
+        "de": "Noor Al-Qulub"
+      },
+      "desc": {
+        "ar": "أذكار ومواقيت الصلاة مع الأذان والقبلة وتلاوات بدون إنترنت، بلا إعلانات. قريباً على Google Play.",
+        "en": "Adhkar, prayer times with adhan, qibla and offline recitations, no ads. Coming soon to Google Play.",
+        "de": "Adhkar, Gebetszeiten mit Adhan, Qibla und Rezitationen offline, ohne Werbung. Bald bei Google Play."
+      },
+      "updated": "26-12-2026",
+      "age": "USK: All ages",
+      "platform": "Android",
+      "links": {
+        "google_play": "https://play.google.com/store/apps/details?id=com.nooralqoloub.app",
+        "microsoft": "",
+        "amazon": "",
+        "website": ""
+      },
+      "policy": {
+        "auto": false,
+        "page": "",
+        "perms": [],
+        "note": {
+          "ar": "",
+          "en": "",
+          "de": ""
+        }
+      },
+      "page": "app-noor-al-qulub.html",
+      "long": {
+        "ar": "نور القلوب رفيقك اليومي للعبادة: أذكار الصباح والمساء، المصحف الشريف، تلاوات القرآن الكريم، مواقيت الصلاة، الأذان واتجاه القبلة في تطبيق واحد، بلا إعلانات.\n\n📿 الأذكار\n• أذكار الصباح والمساء مع عداد وحفظ التقدم\n• أذكار المسلم: الاستيقاظ والنوم والصلاة وغيرها\n• تذكير يومي بالأذكار وودجت على الشاشة الرئيسية\n• سبحة إلكترونية للتسبيح\n• أسماء الله الحسنى مع معانيها\n\n📖 القرآن الكريم\n• المصحف الشريف مع علامة حفظ وتغيير حجم الخط\n• تلاوات: جزء عم وسور فاضلة وأدعية من القرآن\n• الرقية الشرعية وآيات الشفاء والسكينة\n• تكرار التلاوة ومؤقت النوم\n\n🕌 الصلاة\n• مواقيت الصلاة حسب موقعك أو مدينتك\n• أذان عند دخول الوقت بأصوات متعددة\n• طرق حساب متعددة: أم القرى، رابطة العالم الإسلامي وغيرها\n• ضبط الدقائق لتطابق توقيت مسجدك\n• اتجاه القبلة بالبوصلة\n\n🌙 رمضان والأعياد\n• إمساكية رمضان وعد تنازلي للإفطار والسحور\n• ختمة القرآن وأدعية رمضان\n• مواعيد الأعياد والمناسبات الإسلامية\n\nثلاث لغات: العربية والإنكليزية والألمانية.\nالتلاوات والأذكار والمواقيت تعمل بدون إنترنت.",
+        "en": "Noor Al-Qulub is your daily Muslim companion: morning and evening adhkar, the Holy Quran, Quran recitations, prayer times, adhan and qibla direction in one app, with no ads.\n\n📿 Adhkar & dhikr\n• Morning and evening adhkar with counter and saved progress\n• Daily Muslim adhkar and duas: waking up, sleep, prayer and more\n• Daily adhkar reminders and a home screen widget\n• Digital tasbih counter\n• 99 Names of Allah with their meanings (in Arabic)\n\n📖 Holy Quran\n• Quran (mushaf) with bookmark and adjustable font size\n• Recitations: Juz Amma, virtuous surahs and Quranic duas\n• Ruqyah, verses of healing and tranquillity\n• Repeat and sleep timer\n\n🕌 Prayer\n• Salah prayer times for your location or city\n• Adhan at prayer time with several voices\n• Calculation methods: Umm al-Qura, Muslim World League and more\n• Adjust minutes to match your local mosque\n• Qibla compass\n\n🌙 Ramadan & Eid\n• Ramadan imsakiya with countdown to iftar and suhoor\n• Quran khatma tracker and Ramadan duas\n• Dates of Eid and Islamic occasions\n\nInterface in Arabic, English and German. Religious texts are shown in Arabic.\nRecitations, adhkar and prayer times work offline.",
+        "de": "Noor Al-Qulub ist dein täglicher Begleiter als Muslim: Adhkar am Morgen und Abend, der Koran, Koran-Rezitationen, Gebetszeiten, Adhan und Qibla-Richtung in einer App – ohne Werbung.\n\n📿 Adhkar & Dhikr\n• Morgen- und Abend-Adhkar mit Zähler und gespeichertem Fortschritt\n• Adhkar und Bittgebete für den Alltag: Aufwachen, Schlafen, Gebet und mehr\n• Tägliche Erinnerungen und ein Widget für den Startbildschirm\n• Digitale Gebetskette (Tasbih)\n• Die 99 Namen Allahs mit ihren Bedeutungen (auf Arabisch)\n\n📖 Der edle Koran\n• Koran (Mushaf) mit Lesezeichen und einstellbarer Schriftgröße\n• Rezitationen: Juz Amma, edle Suren und Bittgebete aus dem Koran\n• Ruqya, Verse der Heilung und der Ruhe\n• Wiederholen und Schlaftimer\n\n🕌 Gebet\n• Gebetszeiten für deinen Standort oder deine Stadt\n• Adhan zur Gebetszeit mit mehreren Stimmen\n• Berechnungsmethoden: Umm al-Qura, Islamische Weltliga und weitere\n• Minuten anpassen, passend zu deiner Moschee\n• Qibla-Kompass\n\n🌙 Ramadan und Feste\n• Ramadan-Imsakiya mit Countdown bis Iftar und Suhur\n• Khatma-Fortschritt und Ramadan-Bittgebete\n• Termine der islamischen Feste und Anlässe\n\nOberfläche auf Deutsch, Englisch und Arabisch. Die religiösen Texte erscheinen auf Arabisch.\nRezitationen, Adhkar und Gebetszeiten funktionieren offline."
+      },
+      "shots": [
+        "assets/shots/noor_al_qulub/1.webp",
+        "assets/shots/noor_al_qulub/2.webp",
+        "assets/shots/noor_al_qulub/3.webp",
+        "assets/shots/noor_al_qulub/4.webp",
+        "assets/shots/noor_al_qulub/5.webp",
+        "assets/shots/noor_al_qulub/6.webp",
+        "assets/shots/noor_al_qulub/7.webp",
+        "assets/shots/noor_al_qulub/8.webp"
+      ]
     }
   ],
   "stores": [
