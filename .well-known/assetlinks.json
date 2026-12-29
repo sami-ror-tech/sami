@@ -1,12 +1,17 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.nooralqoloub.app",
       "sha256_cert_fingerprints": [
         "6F:DD:50:D7:A4:8E:B7:E0:31:18:0F:C5:BB:D7:53:96:9F:24:6D:6D:9A:4F:6C:ED:F8:1F:07:38:DB:68:42:2B",
-        "8E:93:20:2D:4B:53:86:86:94:A8:97:FA:3D:23:85:1A:FF:B4:69:5C:42:CE:AB:0D:06:26:EF:DC:83:ED:05:7C"
+        "8E:93:20:2D:4B:53:86:86:94:A8:97:FA:3D:23:85:1A:FF:B4:69:5C:42:CE:AB:0D:06:26:EF:DC:83:ED:05:7C",
+        "CB:2E:27:6D:AB:41:46:9F:D8:2F:60:5D:8E:95:99:69:AC:18:75:48:6F:CE:8E:DE:EB:72:5A:6F:74:0C:74:1C",
+        "A2:0D:62:20:38:86:55:C8:8B:76:82:19:E7:AC:87:00:A1:12:C8:D9:4B:95:7E:92:82:94:1F:0D:74:C9:18:FD",
+        "7E:EC:35:3C:3F:0D:D5:04:2A:25:9B:D0:11:27:E9:0C:D8:9A:A9:54:F7:75:C1:67:88:0F:06:A5:3C:F9:E6:FF"
       ]
     }
   }
