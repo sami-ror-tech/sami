@@ -7,7 +7,8 @@
       ".gitignore",
       ".git/**",
       ".github/**",
-      "**/.*",
+      ".backups/**",
+      ".firebase/**",
       "**/node_modules/**"
     ],
     "cleanUrls": false,

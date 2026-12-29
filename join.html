@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>دعوة إلى العيلة - نور القلوب</title>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(#0d0b26,#2a1a4e);color:#fff;font-family:system-ui,Tahoma,sans-serif;text-align:center}
+  main{width:min(92vw,380px);padding:24px 0}
+  h1{color:#ffd700;font-size:26px;margin:0 0 6px}
+  p{margin:6px 0 18px;opacity:.85;line-height:1.7}
+  .code{direction:ltr;font-size:40px;letter-spacing:8px;font-weight:700;border:2px solid #ffd700;border-radius:18px;padding:16px;margin-bottom:14px;user-select:all}
+  .btn{display:block;width:100%;box-sizing:border-box;padding:14px;margin-top:10px;border-radius:30px;border:1px solid #ffe9a6;font:700 18px system-ui,Tahoma,sans-serif;color:#fff;text-decoration:none;cursor:pointer}
+  .open{background:#0e7c66}.copy{background:#2f4fa8}.store{background:#4a3a7e}
+  small{display:block;margin-top:18px;opacity:.6;line-height:1.7}
+</style>
+</head>
+<body>
+<main>
+  <h1>دعوة إلى العيلة</h1>
+  <p id="intro">حزورة رمضان في تطبيق نور القلوب<br>Join our family in the Ramadan Riddle</p>
+  <div class="code" id="code"></div>
+  <a class="btn open" id="open">افتح في التطبيق · Open in app</a>
+  <button class="btn copy" id="copy">انسخ الرمز · Copy code</button>
+  <a class="btn store" href="https://play.google.com/store/apps/details?id=com.nooralqoloub.app">حمّل التطبيق · Get the app</a>
+  <small>إذا لم يُفتح التطبيق: انسخ الرمز، ثم رمضان ← حزورة رمضان ← العيلة، واضغط «لصق».</small>
+</main>
+<script>
+  var raw = (new URLSearchParams(location.search).get("c") || "").toUpperCase();
+  var code = /^[A-HJ-NP-Z2-9]{6}$/.test(raw) ? raw : "";
+  var $ = function (id) { return document.getElementById(id); };
+  if (!code) {
+    $("code").hidden = $("open").hidden = $("copy").hidden = true;
+    $("intro").textContent = "الرابط غير مكتمل. اطلب رمز العيلة ممن دعاك.";
+  }
+  $("code").textContent = code;
+  $("open").href = "intent://sami-ror-tech.web.app/join.html?c=" + code + "#Intent;scheme=https;package=com.nooralqoloub.app;end";
+  $("copy").onclick = function () {
+    navigator.clipboard.writeText(code).then(function () { $("copy").textContent = "تم النسخ ✓"; });
+  };
+</script>
+</body>
+</html>
